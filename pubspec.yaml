@@ -1,0 +1,19 @@
+name: is_trajectory_runner_api
+description: >-
+  trajectory_runner's contract: the logbook entries it writes, as types every
+  reader shares, so no reader keeps a decoder of its own.
+version: 0.1.0
+repository: https://github.com/intersyntactic/trajectory_runner_api
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  checked_json: ^0.6.0
+  is_logbook_format: ^0.5.0
+  is_pool_user_vocabulary: ^0.2.0
+  is_shapes: ^0.8.0
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.33.0
